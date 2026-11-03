@@ -3,17 +3,15 @@ compatibility_date = "2026-05-12"
 main = "./src/index.ts"
 
 [vars]
-FROM_EMAIL = "cqumirror@tano.asia"
+FROM_EMAIL = "notice@lanunion.org.cn"
 
 [[kv_namespaces]]
 binding = "MAIL_LIST"
 id = "42fc12acac4c40b88e78798ff97f39fb"
 
-# Secrets Store
-[[secrets_store_secrets]]
-binding = "ZEABUR_API_KEY"
-store_id = "909c682d73d447f6833977742b2a5cb9"
-secret_name = "ZEABUR_API_KEY"
+# Cloudflare Email Service
+[[send_email]]
+name = "MAILER"
 
 # Observability
 [observability]
